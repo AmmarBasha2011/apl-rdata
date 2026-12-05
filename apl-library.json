@@ -1,0 +1,20 @@
+{
+  "name": "rdata",
+  "package": "rdata",
+  "version": "1.0.0",
+  "title": "مكتبة rdata — مكتبة rdata للغة APL للغة APL",
+  "description": "مكتبة rdata للغة APL. كلمات عربية للغة APL تلف حزمة rdata.",
+  "entry": "rdata_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rdata"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rdata"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rdata"
+}
